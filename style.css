@@ -1,0 +1,31 @@
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  margin: 0;
+  color: #2b2119;
+  background: #fdf6ec;
+}
+
+header, footer {
+  background: #2b2119;
+  color: #fdf6ec;
+  padding: 1.5rem 2rem;
+}
+
+nav a {
+  color: #fdf6ec;
+  margin-right: 1rem;
+  text-decoration: none;
+}
+
+main {
+  padding: 2rem;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.card {
+  border: 1px solid #e0d3bd;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
